@@ -1,6 +1,6 @@
 ### Hi, I'm Lauta 👋
 
-I build software with AI agents in Buenos Aires. I write at [lauta.blog](https://lauta.blog).
+I build software in Buenos Aires. I write at [lauta.blog](https://lauta.blog).
 
 **Building:** [Zero Software](https://zerosoft.ai) · [wikiprompt.org](https://wikiprompt.org), 55,000+ AI prompts, open as a [dataset, API and MCP server](https://github.com/lschiaffino/wikiprompt-dataset).
 
@@ -8,9 +8,7 @@ I build software with AI agents in Buenos Aires. I write at [lauta.blog](https:/
 
 ### Open source
 
-Every day an AI loop looks for an issue people asked for, fixes it, and runs it through a gauntlet of tests and a cold review before it reaches a maintainer. [How it works](https://lauta.blog/blog/open-source-loop).
-
-Merged so far:
+Recently merged:
 
 - [gopherium/gophenberg#688](https://github.com/gopherium/gophenberg/pull/688): own 500 page for the Astro theme kit
 - [erkamyaman/unslop-anything#1182](https://github.com/erkamyaman/unslop-anything/pull/1182): detect Tamagui and Gluestack inputs hidden by the keyboard
