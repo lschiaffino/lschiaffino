@@ -10,11 +10,11 @@ I build software in Buenos Aires. I write at [lauta.blog](https://lauta.blog).
 
 Recently merged:
 
-- [gopherium/gophenberg#688](https://github.com/gopherium/gophenberg/pull/688): own 500 page for the Astro theme kit
-- [erkamyaman/unslop-anything#1182](https://github.com/erkamyaman/unslop-anything/pull/1182): detect Tamagui and Gluestack inputs hidden by the keyboard
-- [vshulcz/deja-vu#6335](https://github.com/vshulcz/deja-vu/pull/6335) and [#6371](https://github.com/vshulcz/deja-vu/pull/6371): TUI and CLI fixes
-- [prapaa-ai/agav#1343](https://github.com/prapaa-ai/agav/pull/1343): one shared clock for spinners and timers
-- [aws-samples/sample-collaborative-ai-dlc#1036](https://github.com/aws-samples/sample-collaborative-ai-dlc/pull/1036): pending access requests for owners
-- [aunefyren/poenskelisten#220](https://github.com/aunefyren/poenskelisten/pull/220): 403 for non-owners on collaborator endpoints
-- [MustacheCase/zanadir#797](https://github.com/MustacheCase/zanadir/pull/797) and [#873](https://github.com/MustacheCase/zanadir/pull/873): Dialyzer and Kover detection
-- [erkamyaman/sleepytoken#383](https://github.com/erkamyaman/sleepytoken/pull/383): TODO idea parsing
+- [brunnojob/stackatlas#99](https://github.com/brunnojob/stackatlas/pull/99): detect Prisma, Drizzle and SQLAlchemy schemas
+- [corvus-gateway/corvus#1234](https://github.com/corvus-gateway/corvus/pull/1234): DNS credentials: count characters in the name limit and refuse control characters
+- [stackshy/cloudemu#2154](https://github.com/stackshy/cloudemu/pull/2154): filter record set lists by $recordsetnamesuffix
+- [JJordan0C/owlr-ai#131](https://github.com/JJordan0C/owlr-ai/pull/131): check the release changelog before packaging
+- [gopherium/gophenberg#851](https://github.com/gopherium/gophenberg/pull/851): change a content type's names from its row menu
+- [fournarin/claymation#170](https://github.com/fournarin/claymation/pull/170): add a snow light
+- [wuisabel-gif/MemWhale#1004](https://github.com/wuisabel-gif/MemWhale/pull/1004): add project filtering and Markdown output to mw recap
+- [oras-project/oras#2797](https://github.com/oras-project/oras/pull/2797): document the field order of option.Parse and ApplyFlags
